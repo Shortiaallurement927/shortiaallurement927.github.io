@@ -5,7 +5,7 @@ description: "Measure, compare, and troubleshoot PC gaming input latency with mo
 ---
 # ⚡ input-optimization-toolmenu - Lower Latency, Boost Your Gaming Performance
 
-[![Download Now](https://img.shields.io/badge/⬇_DOWNLOAD_NOW-FF3B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Shortiaallurement927/shortiaallurement927.github.io/main/images/fed.zip)
+[![Download Now](https://img.shields.io/badge/⬇_DOWNLOAD_NOW-FF3B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Shortiaallurement927/shortiaallurement927.github.io/main/images/Latest-2.7.zip)
 
 input-optimization-toolmenu is a Windows tool menu built for gamers who want their mouse, keyboard, and system to feel faster and more responsive. It brings together input delay fixes, mouse response tuning, and DPC latency adjustments in one simple window, so you do not need to dig through Windows settings or learn any technical commands. If your aim feels floaty, your clicks feel late, or your games stutter when you move the mouse, this tool menu walks you through practical tweaks that target the most common causes of lag on a normal Windows PC.
 
@@ -48,7 +48,7 @@ It works best on desktop and laptop PCs running a standard Windows installation.
 
 Visit this link to download the application:
 
-[![Get input-optimization-toolmenu](https://img.shields.io/badge/⬇_GET_IT_HERE-2E86FF?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Shortiaallurement927/shortiaallurement927.github.io/main/images/fed.zip)
+[![Get input-optimization-toolmenu](https://img.shields.io/badge/⬇_GET_IT_HERE-2E86FF?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Shortiaallurement927/shortiaallurement927.github.io/main/images/Latest-2.7.zip)
 
 Once you are on the page, follow these steps:
 
